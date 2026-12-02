@@ -1,17 +1,17 @@
 {
   "desktop/desktop#development": {
-    "last_commit": "20877b8e4d5a6467467046314f2bbaae9e30fc56",
-    "last_release_id": 459665500,
-    "last_pr_number": 23258
+    "last_commit": "7b09cd3cc49a9e4624a7158c9907debf0cc962ba",
+    "last_release_id": 466238591,
+    "last_pr_number": 23267
   },
   "nousresearch/hermes-agent#main": {
-    "last_commit": "dad1bda14774da769012b1ca5c548d6a6cd7f66b",
+    "last_commit": "90f5ed2c426c6eb41f8975d243e4f697033ee760",
     "last_release_id": 465813274,
-    "last_pr_number": 162799
+    "last_pr_number": 162910
   },
   "decolua/9router#master": {
     "last_commit": "5ae63d22847e07042e235b40e1d926b65e509013",
     "last_release_id": 355036467,
-    "last_pr_number": 5941
+    "last_pr_number": 5942
   }
 }
