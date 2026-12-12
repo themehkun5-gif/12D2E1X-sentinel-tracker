@@ -5,13 +5,13 @@
     "last_pr_number": 23360
   },
   "nousresearch/hermes-agent#main": {
-    "last_commit": "2a1f62ec71afb6621efef464399a591800a227fd",
-    "last_release_id": 479234857,
-    "last_pr_number": 168710
+    "last_commit": "a07bdb745561ea6a2679b0bdfc2d5b6388cab9fb",
+    "last_release_id": 479767950,
+    "last_pr_number": 168922
   },
   "decolua/9router#master": {
     "last_commit": "17427458f52a7b5271416c09ddf4ea30308cf5ae",
     "last_release_id": 355036467,
-    "last_pr_number": 6067
+    "last_pr_number": 6074
   }
 }
